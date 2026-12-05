@@ -8,7 +8,7 @@ Site one-page statique : accompagnement, revue et création de sites et d'applic
 index.html        la page
 css/style.css     les styles
 js/main.js        onglets de l'exemple, ouverture des mentions légales, envoi du formulaire
-fonts/            Sofia Sans Condensed et Instrument Sans (licence SIL OFL)
+fonts/            Fraunces et Instrument Sans (licence SIL OFL)
 ```
 
 Aucune étape de compilation : ouvrir `index.html` dans un navigateur suffit.

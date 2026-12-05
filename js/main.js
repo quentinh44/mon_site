@@ -78,7 +78,7 @@
       .then(function (response) {
         if (response.ok) {
           form.reset();
-          showMessage("Merci, votre message est bien parti. Je vous réponds sous 48 h.", false);
+          showMessage("Merci, votre message est bien parti. Je vous réponds sous 48 h.", false);
         } else {
           showMessage("Le message n’a pas pu être envoyé. Réessayez, ou écrivez-moi à [EMAIL].", true);
         }

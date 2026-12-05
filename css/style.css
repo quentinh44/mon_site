@@ -1,17 +1,24 @@
-/* VOICE  occasion : vitrine d'un indépendant, sûre d'elle, franche, sans jargon
+/* VOICE  occasion : vitrine d'un indépendant, chaleureuse et sûre d'elle, sans jargon
    IDEA   le passage « de vos mots à un outil qui marche » : une fiche écrite et l'écran qu'elle devient
-   PICTURE grand bandeau vermillon : la fiche d'exemple + un téléphone montrant le résultat (ou le site à revoir, annoté)
-   COLOUR blanc franc, noir chaud, vermillon #FF4A1C en grands aplats ; gris chaud pour les bandes calmes
-   TYPE   Sofia Sans Condensed 800 (titres, prix) + Instrument Sans (texte)
+   PICTURE grand bandeau corail : la fiche d'exemple + un téléphone montrant le résultat (ou le site à revoir, annoté)
+   COLOUR fond pêche, encre aubergine, corail en grands aplats ; pêche plus soutenue pour les bandes calmes
+   TYPE   Fraunces (titres, prix, citations en italique) + Instrument Sans (texte)
    LAYOUT laptop : titre large à gauche, accroche + boutons à droite, puis bandeau pleine largeur (intro | fiche | téléphone) ;
           téléphone : titre, boutons, puis intro, téléphone, fiche empilés */
 
 /* ---------- Polices ---------- */
 @font-face{
-  font-family:"Sofia Sans Condensed";
-  src:url("../fonts/SofiaSansCondensed.woff2") format("woff2");
-  font-weight:600 900;
+  font-family:"Fraunces";
+  src:url("../fonts/Fraunces.woff2") format("woff2");
+  font-weight:400 700;
   font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Fraunces";
+  src:url("../fonts/Fraunces-Italic.woff2") format("woff2");
+  font-weight:400 700;
+  font-style:italic;
   font-display:swap;
 }
 @font-face{
@@ -25,18 +32,19 @@
 /* ---------- Variables ---------- */
 :root{
   color-scheme:light;
-  --paper:#FFFFFF;
-  --grey:#F2EFEB;
-  --ink:#15110F;
-  --muted:#5B534D;
-  --line:#DDD6CF;
-  --red:#FF4A1C;
-  --red-soft:#FFE8DF;
-  --on-dark:#BDB4AD;
-  --display:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --bg:#FCEFE6;
+  --paper:#FFFAF6;
+  --grey:#F6DFD0;
+  --ink:#2D1B2B;
+  --muted:#6A5463;
+  --line:#EBD3C5;
+  --red:#F28B6C;
+  --red-soft:#FFDCCD;
+  --on-dark:#E2CFDA;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
   --text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --r-sm:8px;
-  --r:16px;
+  --r-sm:10px;
+  --r:24px;
   --gutter:max(5vw,20px);
   --ease:cubic-bezier(.22,1,.36,1);
 }
@@ -45,9 +53,9 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:clip;accent-color:var(--red)}
+body{margin:0;background:var(--bg);font-variation-settings:"SOFT" 100;color:var(--ink);font:400 1.0625rem/1.6 var(--text);overflow-x:clip;accent-color:var(--red)}
 ::selection{background:var(--red);color:var(--ink)}
-h1,h2,h3,h4{margin:0;font-family:var(--display);font-weight:800;letter-spacing:-.01em;line-height:1.05;text-wrap:balance}
+h1,h2,h3,h4{margin:0;font-family:var(--display);font-weight:600;font-variation-settings:"SOFT" 100;letter-spacing:-.015em;line-height:1.08;text-wrap:balance}
 p{margin:0}
 a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:.22em}
 a:hover{text-decoration-color:currentColor}
@@ -70,7 +78,7 @@ a:hover{text-decoration-color:currentColor}
 /* ---------- En-tête ---------- */
 .top{padding:0 var(--gutter)}
 .top .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
-.logo{font:800 1.5rem/1 var(--display);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.logo{font:600 1.4rem/1 var(--display);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
 nav{display:flex;align-items:center;gap:30px;font-weight:600;font-size:.98rem}
 nav a{text-decoration:none}
 nav a:not(.btn):hover{text-decoration:underline;text-decoration-color:var(--red)}
@@ -78,7 +86,7 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 
 /* ---------- Premier écran ---------- */
 .hero-head{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding:clamp(32px,5vw,72px) var(--gutter) clamp(40px,5vw,64px);max-width:calc(1240px + 2 * var(--gutter))}
-.hero h1{font-size:clamp(2.8rem,5vw,4.6rem);line-height:.98;letter-spacing:-.025em}
+.hero h1{font-size:clamp(2.5rem,4.3vw,4rem);line-height:1.04;letter-spacing:-.025em}
 .hero .sub{font-size:1.15rem;margin-bottom:26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero .small{margin-top:22px;font-size:.92rem;color:var(--muted)}
@@ -86,7 +94,7 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 /* le bandeau vermillon */
 .stage{background:var(--red);padding:clamp(40px,5vw,72px) var(--gutter);overflow:hidden}
 .stage-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);gap:40px;align-items:center}
-.stage-title{font:800 clamp(1.9rem,3vw,2.6rem)/1 var(--display);letter-spacing:-.015em;margin-bottom:14px}
+.stage-title{font:600 clamp(1.7rem,2.5vw,2.2rem)/1.08 var(--display);letter-spacing:-.015em;margin-bottom:14px}
 .stage-intro>p:not(.stage-title){font-size:1.05rem;max-width:34ch;margin-bottom:26px}
 .stage :focus-visible{outline-color:var(--ink)}
 
@@ -102,16 +110,16 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 .demo.off{visibility:hidden}
 
 /* la fiche */
-.fiche{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r);overflow:hidden}
+.fiche{background:var(--paper);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:var(--r);overflow:hidden}
 .fiche-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:2px solid var(--ink)}
-.fiche-head h2{font-size:1.7rem}
-.stamp{border:2px solid var(--ink);border-radius:999px;padding:2px 12px;font:600 .85rem/1.5 var(--text)}
+.fiche-head h2{font-size:1.45rem}
+.stamp{transform:rotate(-4deg);border:2px solid var(--ink);border-radius:999px;padding:2px 12px;font:600 .85rem/1.5 var(--text)}
 .fiche dl{margin:0}
 .fiche .row{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px 22px;border-bottom:1px solid var(--line)}
 .fiche .row:last-child{border-bottom:0}
 .fiche dt{font:600 .85rem/1.45 var(--text);color:var(--muted);padding-top:2px}
 .fiche dd{margin:0;font-size:.98rem;line-height:1.5}
-.fiche .said{font-weight:600;font-size:1.05rem}
+.fiche .said{font:italic 500 1.12rem/1.45 var(--display)}
 .fiche .do{background:var(--red-soft);margin:-4px -10px;padding:4px 10px;border-radius:var(--r-sm);font-weight:600}
 .num{display:inline-grid;place-items:center;width:20px;height:20px;margin-right:6px;border-radius:50%;background:var(--red);font:700 .8rem/1 var(--text);vertical-align:1px}
 .fiche-foot{padding:11px 22px;border-top:1px solid var(--line);background:var(--grey);font-size:.85rem;color:var(--muted)}
@@ -127,7 +135,7 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 .app-top{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 4px}
 .app-top b{font-size:16px}
 .app-top span{color:var(--muted)}
-.app-h{font:800 28px/1.1 var(--display);margin-bottom:12px}
+.app-h{font:600 25px/1.1 var(--display);margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .chip{padding:5px 11px;border:1px solid var(--line);border-radius:999px}
 .chip.sel{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -146,7 +154,7 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 
 /* le site du menuisier, à revoir */
 .site-nav{display:flex;justify-content:space-between;align-items:center;margin:18px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.site-nav b{font:800 17px/1 var(--display)}
+.site-nav b{font:600 15px/1 var(--display)}
 .burger{display:grid;gap:3px}
 .burger i{display:block;width:18px;height:2px;background:var(--ink)}
 .wood{height:150px;border-radius:12px;background:repeating-linear-gradient(100deg,#C79E74 0 14px,#B98E63 14px 22px,#D2AB82 22px 34px);margin-bottom:12px}
@@ -173,17 +181,17 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 
 /* ---------- En-têtes de section ---------- */
 .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
-.sec-head h2,.faq-grid>h2,.contact-intro h2{font-size:clamp(2.4rem,4.6vw,3.9rem);letter-spacing:-.02em}
+.sec-head h2,.faq-grid>h2,.contact-intro h2{font-size:clamp(2.2rem,3.8vw,3.3rem);letter-spacing:-.02em}
 .lead{font-size:1.12rem;color:var(--muted);max-width:52ch}
 .fine{margin-top:28px;font-size:.92rem;color:var(--muted);max-width:72ch}
 
 /* ---------- Par où commencer ---------- */
 .fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .path{display:flex;flex-direction:column;gap:12px;padding:clamp(28px,3.5vw,48px);border-radius:var(--r)}
-.path h3{font-size:clamp(2rem,3vw,2.6rem)}
+.path h3{font-size:clamp(1.8rem,2.5vw,2.25rem)}
 .path .for{font-weight:700;font-size:1.1rem}
 .path .from{margin-top:12px;font-size:1rem}
-.path .from strong{display:block;font:800 clamp(3.4rem,6vw,5rem)/.95 var(--display);letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.path .from strong{display:block;font:600 clamp(3rem,5vw,4.2rem)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:lining-nums}
 .path-actions{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
 .more{font-weight:600}
 .path.dark{background:var(--ink);color:#fff}
@@ -196,26 +204,26 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 .route{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
 .route::before{content:"";position:absolute;top:27px;left:28px;right:0;height:4px;background:var(--ink);border-radius:2px}
 .route li{position:relative}
-.stop{display:grid;place-items:center;width:58px;height:58px;margin-bottom:22px;border:4px solid var(--ink);border-radius:50%;background:var(--red);font:800 1.6rem/1 var(--display)}
-.route h3{font-size:1.75rem;margin-bottom:10px}
+.stop{display:grid;place-items:center;width:58px;height:58px;margin-bottom:22px;border:4px solid var(--ink);border-radius:50%;background:var(--red);font:600 1.6rem/1 var(--display)}
+.route h3{font-size:1.5rem;margin-bottom:10px}
 .route p{color:var(--muted);max-width:40ch}
 
 /* ---------- Vous vous reconnaissez ---------- */
 .needs{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .needs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
-.needs q{font:700 clamp(1.4rem,2.4vw,2rem)/1.15 var(--display);letter-spacing:-.01em;quotes:"«\00a0" "\00a0»"}
+.needs q{font:italic 500 clamp(1.3rem,2.1vw,1.75rem)/1.25 var(--display);letter-spacing:-.01em;quotes:"«\00a0" "\00a0»"}
 .tag{padding:8px 16px;border:2px solid var(--ink);border-radius:999px;font-weight:600;font-size:.95rem;white-space:nowrap}
 .tag.hot{background:var(--red);border-color:var(--red)}
 
 /* ---------- Tarifs ---------- */
 .tarifs{border-top:2px solid var(--ink)}
 .lot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:20px 48px;padding:36px 0;border-bottom:1px solid var(--line)}
-.grp{font-size:1.75rem;line-height:1.1}
+.grp{font-size:1.55rem;line-height:1.15}
 .items{display:grid;gap:12px}
 .item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:22px 24px;background:var(--paper);border-radius:var(--r)}
-.item h4{font-size:1.45rem;line-height:1.15}
+.item h4{font-size:1.3rem;line-height:1.2}
 .item p{grid-column:1;color:var(--muted);max-width:56ch}
-.item .price{grid-column:2;grid-row:1 / span 2;align-self:start;font:800 2.1rem/1 var(--display);color:var(--ink);white-space:nowrap;font-variant-numeric:lining-nums}
+.item .price{grid-column:2;grid-row:1 / span 2;align-self:start;font:600 2.1rem/1 var(--display);color:var(--ink);white-space:nowrap;font-variant-numeric:lining-nums}
 .item .price.ask{font:600 1rem/1.6 var(--text);padding:6px 14px;border:2px solid var(--ink);border-radius:999px}
 .item .keep{grid-column:1 / -1;margin-top:6px;font-weight:600;color:var(--ink)}
 .item.feat{background:var(--ink);color:#fff}
@@ -227,13 +235,13 @@ nav .btn{min-height:44px;padding:8px 20px;white-space:nowrap}
 .band.red{background:var(--red)}
 .band.red .lead{color:var(--ink)}
 .vows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:2px solid var(--ink);padding-top:28px}
-.vows h3{font-size:1.6rem;margin-bottom:10px}
-.name{margin-top:44px;font:800 2.2rem/1 var(--display)}
+.vows h3{font-size:1.4rem;margin-bottom:10px}
+.name{margin-top:44px;font:italic 500 2rem/1 var(--display)}
 
 /* ---------- Lexique ---------- */
 .lex{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;border-top:2px solid var(--ink)}
 .lex div{padding:24px 0;border-bottom:1px solid var(--line)}
-.lex dt{font:800 1.45rem/1.15 var(--display);margin-bottom:6px}
+.lex dt{font:600 1.45rem/1.15 var(--display);margin-bottom:6px}
 .lex dd{margin:0;color:var(--muted)}
 
 /* ---------- FAQ ---------- */
@@ -324,10 +332,10 @@ footer span:last-child{margin-left:auto}
 @media (max-width:640px){
   body{font-size:1rem}
   .top .in{min-height:68px;gap:12px}
-  .logo{font-size:1.25rem}
+  .logo{font-size:1.15rem}
   nav{gap:16px;font-size:.95rem}
   nav .btn{padding:8px 16px}
-  .hero h1{font-size:clamp(2.5rem,11vw,3.2rem)}
+  .hero h1{font-size:clamp(2.2rem,9.5vw,2.8rem)}
   .hero .sub{font-size:1.04rem;margin-bottom:20px}
   .cta .btn{flex:1 1 100%}
   .hero .small{margin-top:16px}
@@ -343,14 +351,17 @@ footer span:last-child{margin-left:auto}
   .needs li{grid-template-columns:1fr;gap:12px}
   .needs .tag{justify-self:start}
   .item{padding:20px 18px;gap:4px 16px}
-  .item h4{font-size:1.25rem}
+  .item h4{font-size:1.2rem}
   .item .price{font-size:1.7rem}
   .badge{display:table;margin:8px 0 0}
   .contact .btn{justify-self:stretch}
   footer span:last-child{margin-left:0}
 }
 @media (max-width:380px){
-  .logo{font-size:1.1rem}
+  .logo{font-size:1rem}
   nav{gap:12px}
   nav .btn{padding:8px 12px;font-size:.92rem}
 }
+
+/* Fraunces en version « douce » partout (la propriété font la réinitialiserait sinon) */
+*{font-variation-settings:"SOFT" 100 !important}
