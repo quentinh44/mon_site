@@ -1,0 +1,11 @@
+# Anciennes versions (l'historique git les remplace)
+_archives/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeur
+.vscode/
+.claude/
