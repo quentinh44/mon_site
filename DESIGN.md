@@ -327,6 +327,15 @@ Cercles pleins de 48 px numérotés en 760, chiffres tabulaires : terre cuite, o
 ### Site d’exemple sur argile (signature)
 Une fenêtre de navigateur et un téléphone dessinés en HTML/CSS (unités `cqw`), posés sur la forme d’argile. Le téléphone glisse en place à l’arrivée (1.2 s, rotation finale de 4°), l’argile change de contour en continu ; les deux s’arrêtent avec `prefers-reduced-motion`. La palette interne de l’exemple (blanc cassé, brun, beige) appartient au site montré, pas au système : ne pas la réutiliser ailleurs. La légende dit toujours « Exemple ».
 
+### Onglets Créer | Améliorer (téléphone)
+Sous 720 px, le JS transforme les deux panneaux en onglets : une pilule papier de 5 px de marge intérieure, deux boutons de 48 px de haut ; l’onglet actif prend la couleur de son panneau (terre cuite pour Créer, olive pour Améliorer). Rôles `tablist` / `tab` / `tabpanel`, flèches gauche-droite, Début et Fin ; un lien vers `#creer` ou `#ameliorer` ouvre le bon onglet. Sans JS, ou au-dessus de 720 px, les deux panneaux restent côte à côte.
+
+### Avant / après (signature)
+Un cadre aux coins de 20 à 32 px, en `cqw`, qui superpose un site vieilli (bandeau bleu, liens soulignés, Times : volontairement daté, palette propre à l’illustration) et la version refaite ; la séparation suit `--pos`, pilotée par un `input type="range"` invisible qui couvre le cadre (clavier et tactile natifs). Poignée : filet papier de 3 px et rond terre cuite de 52 px (44 px sur téléphone). Sur téléphone, `--k` agrandit le texte de l’illustration. Légende obligatoire : « Exemple fictif ».
+
+### Bandeau de contact
+Une pilule encre fixée en bas de l’écran (largeur max 760 px) : « Un projet ? », un champ et le bouton terre cuite « Continuer ». Elle apparaît une fois le premier écran passé et disparaît quand la partie contact arrive ; elle glisse depuis le bas (0.55 s), sans animation si `prefers-reduced-motion`. « Continuer » recopie la phrase dans « Votre projet », descend au formulaire et place le curseur dans « Votre nom ». Sur téléphone, le libellé est masqué visuellement mais reste lu.
+
 ## Do's and Don'ts
 
 ### Do:
