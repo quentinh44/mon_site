@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T19:00:00Z",
+  "title": "Design System: [NOM DE L’ACTIVITÉ]",
+  "extensions": {
+    "colorMeta": {
+      "studio-blue": { "role": "primary", "displayName": "Bleu studio", "canonical": "#2747F5", "tonalRamp": ["#0B1356", "#122089", "#1A33CC", "#2747F5", "#5A73F8", "#8EA0FF", "#C3CDFF", "#E9EDFF"] },
+      "studio-blue-deep": { "role": "primary", "displayName": "Bleu profond", "canonical": "#1A33CC", "tonalRamp": ["#0A1250", "#101C7A", "#1528A6", "#1A33CC", "#4459DB", "#7A8BE8", "#B4BFF3", "#E4E8FC"] },
+      "blue-mist": { "role": "primary", "displayName": "Brume bleue", "canonical": "#DDE3FF", "tonalRamp": ["#1B2466", "#33408F", "#5866B5", "#8391D6", "#AEB9EE", "#CDD5FA", "#DDE3FF", "#F2F4FF"] },
+      "blue-on-ink": { "role": "primary", "displayName": "Bleu sur encre", "canonical": "#8EA0FF", "tonalRamp": ["#121C5C", "#24338F", "#3B4FC4", "#5A73F8", "#8EA0FF", "#B2BFFF", "#D3DBFF", "#EEF1FF"] },
+      "ink": { "role": "neutral", "displayName": "Encre", "canonical": "#0E1116", "tonalRamp": ["#0E1116", "#1C2028", "#2A2F38", "#3E444F", "#525A66", "#7A818C", "#B4BAC5", "#E4E6EA"] },
+      "ink-hover": { "role": "neutral", "displayName": "Encre survol", "canonical": "#2A2F38", "tonalRamp": ["#0E1116", "#1C2028", "#2A2F38", "#3E444F", "#525A66", "#7A818C", "#B4BAC5", "#E4E6EA"] },
+      "slate-muted": { "role": "neutral", "displayName": "Ardoise", "canonical": "#525A66", "tonalRamp": ["#0E1116", "#1C2028", "#2A2F38", "#3E444F", "#525A66", "#7A818C", "#B4BAC5", "#E4E6EA"] },
+      "ink-panel-muted": { "role": "neutral", "displayName": "Gris clair sur encre", "canonical": "#B4BAC5", "tonalRamp": ["#1C2028", "#2A2F38", "#3E444F", "#525A66", "#7A818C", "#B4BAC5", "#D5D8DE", "#F4F5F7"] },
+      "paper-white": { "role": "neutral", "displayName": "Blanc", "canonical": "#FFFFFF", "tonalRamp": ["#2A2F38", "#525A66", "#7A818C", "#B4BAC5", "#D5D8DE", "#E4E6EA", "#F4F5F7", "#FFFFFF"] },
+      "cool-grey": { "role": "neutral", "displayName": "Gris froid", "canonical": "#F4F5F7", "tonalRamp": ["#2A2F38", "#525A66", "#7A818C", "#B4BAC5", "#C9CDD4", "#E4E6EA", "#F4F5F7", "#FAFBFC"] },
+      "hairline": { "role": "neutral", "displayName": "Filet", "canonical": "#E4E6EA", "tonalRamp": ["#2A2F38", "#525A66", "#7A818C", "#B4BAC5", "#C9CDD4", "#E4E6EA", "#F4F5F7", "#FAFBFC"] },
+      "outline-grey": { "role": "neutral", "displayName": "Contour gris", "canonical": "#C9CDD4", "tonalRamp": ["#2A2F38", "#525A66", "#7A818C", "#B4BAC5", "#C9CDD4", "#E4E6EA", "#F4F5F7", "#FAFBFC"] },
+      "error-field": { "role": "error", "displayName": "Champ invalide", "canonical": "#FF8F8F", "tonalRamp": ["#3D0606", "#7A1212", "#B32424", "#E04848", "#FF8F8F", "#FFB5B5", "#FFE4E4", "#FFF4F4"] },
+      "error-bg": { "role": "error", "displayName": "Fond d’erreur", "canonical": "#FFE4E4", "tonalRamp": ["#3D0606", "#7A1212", "#B32424", "#E04848", "#FF8F8F", "#FFB5B5", "#FFE4E4", "#FFF4F4"] },
+      "error-text": { "role": "error", "displayName": "Texte d’erreur", "canonical": "#7A1212", "tonalRamp": ["#3D0606", "#7A1212", "#B32424", "#E04848", "#FF8F8F", "#FFB5B5", "#FFE4E4", "#FFF4F4"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Titre du premier écran, sur trois lignes ; clamp(2.2rem, 10.4vw, 2.9rem) sous 640 px." },
+      "display-page": { "displayName": "Display de page", "purpose": "Titre d’une page secondaire sans capture à côté." },
+      "headline": { "displayName": "Headline", "purpose": "Titres de section." },
+      "title": { "displayName": "Title", "purpose": "Titres des deux panneaux d’offre." },
+      "title-sm": { "displayName": "Title-sm", "purpose": "Titres des étapes et des prestations (1.45 à 1.5rem)." },
+      "price": { "displayName": "Price", "purpose": "Montants, chiffres tabulaires, sans retour à la ligne." },
+      "body": { "displayName": "Body", "purpose": "Texte courant ; 1rem sous 640 px." },
+      "lead": { "displayName": "Lead", "purpose": "Chapeaux de section et sous-titre du premier écran, en ardoise." },
+      "label": { "displayName": "Label", "purpose": "Libellés de formulaire, boutons, questions dépliables." },
+      "small": { "displayName": "Small", "purpose": "Mentions de paiement, pied de page, notes." }
+    },
+    "shadows": [
+      { "name": "lift", "value": "0 18px 36px -18px rgba(14,17,22,.28), 0 2px 6px -2px rgba(14,17,22,.08)", "purpose": "Cartes de prix et de prestations au survol, avec translation de -3 px." },
+      { "name": "product-rest", "value": "0 30px 60px -28px rgba(14,17,22,.35), 0 2px 8px -2px rgba(14,17,22,.08)", "purpose": "Fenêtre de navigateur de la capture d’exemple." },
+      { "name": "handset", "value": "0 28px 50px -20px rgba(14,17,22,.5)", "purpose": "Téléphone de la capture d’exemple." },
+      { "name": "field-focus", "value": "0 0 0 3px rgba(39,71,245,.45)", "purpose": "Champ actif sur le panneau contact." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16,1,.3,1)", "purpose": "Courbe unique de toutes les transitions." },
+      { "name": "state", "value": ".2s–.25s", "purpose": "Couleurs et contours au survol." },
+      { "name": "lift", "value": ".35s", "purpose": "Soulèvement des cartes au survol." },
+      { "name": "arrow", "value": ".3s", "purpose": "Flèche des boutons : +3 px au survol (-3 px pour le retour)." },
+      { "name": "phone-in", "value": "1.1s, délai .25s, depuis translate(22%,18%) rotate(5deg)", "purpose": "Le téléphone glisse en place sur la capture à l’arrivée ; coupé en mouvement réduit." }
+    ],
+    "breakpoints": [
+      { "name": "nav-wrap", "value": "1100px" },
+      { "name": "tablet", "value": "960px" },
+      { "name": "stack", "value": "720px" },
+      { "name": "phone", "value": "640px" },
+      { "name": "narrow", "value": "380px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale : pilule bleu studio avec flèche SVG maison qui avance au survol.",
+      "html": "<a class=\"ds-btn\" href=\"#\"><span>Je veux un site</span><svg class=\"ds-ar\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 10h11m-4.5-5 5 5-5 5\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px 12px 26px;border:1.5px solid #2747F5;border-radius:999px;background:#2747F5;color:#fff;font:600 1rem/1.2 \"Hanken Grotesk\",system-ui,sans-serif;letter-spacing:-.005em;text-decoration:none;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),border-color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:#1A33CC;border-color:#1A33CC}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #2747F5;outline-offset:3px}.ds-ar{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s cubic-bezier(.16,1,.3,1)}.ds-btn:hover .ds-ar{transform:translateX(3px)}"
+    },
+    {
+      "name": "Bouton fantôme",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Seconde action à côté du bouton principal : pilule transparente à contour gris.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\"><span>J’ai déjà un site</span><svg class=\"ds-ar\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M4 10h11m-4.5-5 5 5-5 5\"/></svg></a>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px 12px 26px;border:1.5px solid #C9CDD4;border-radius:999px;background:transparent;color:#0E1116;font:600 1rem/1.2 \"Hanken Grotesk\",system-ui,sans-serif;text-decoration:none;transition:border-color .25s cubic-bezier(.16,1,.3,1)}.ds-btn-ghost:hover{border-color:#0E1116}.ds-btn-ghost:focus-visible{outline:2px solid #2747F5;outline-offset:3px}.ds-btn-ghost .ds-ar{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s cubic-bezier(.16,1,.3,1)}.ds-btn-ghost:hover .ds-ar{transform:translateX(3px)}"
+    },
+    {
+      "name": "Panneau d’offre « Créer » avec carte de prix",
+      "kind": "card",
+      "refersTo": "offer-panel-create",
+      "description": "Panneau bleu studio, coins 20 px, portant des cartes de prix blanches qui se soulèvent au survol.",
+      "html": "<article class=\"ds-offer\"><h3>Créer mon site</h3><p class=\"ds-for\">Vous n’avez pas encore de site.</p><ul class=\"ds-prices\"><li><span class=\"ds-name\">Site vitrine</span><span class=\"ds-price\">999 €</span><span class=\"ds-desc\">Vos prestations, vos photos et un formulaire de contact.</span></li></ul><a class=\"ds-on-blue\" href=\"#\">Je veux un site</a></article>",
+      "css": ".ds-offer{display:flex;flex-direction:column;gap:8px;padding:28px 32px 32px;border-radius:20px;background:#2747F5;color:#fff;font-family:\"Hanken Grotesk\",system-ui,sans-serif}.ds-offer h3{margin:0;font-size:2.1rem;font-weight:700;letter-spacing:-.035em;line-height:1.04}.ds-for{margin:0;color:#DDE3FF;font-size:1.05rem}.ds-prices{list-style:none;margin:8px 0 6px;padding:0;display:grid;gap:10px}.ds-prices li{display:grid;grid-template-columns:1fr auto;gap:8px 20px;align-items:baseline;padding:22px 24px;border-radius:14px;background:#fff;color:#0E1116;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s cubic-bezier(.16,1,.3,1)}.ds-prices li:hover{transform:translateY(-3px);box-shadow:0 18px 36px -18px rgba(14,17,22,.28),0 2px 6px -2px rgba(14,17,22,.08)}.ds-name{font-size:1.18rem;line-height:1.25;font-weight:650;letter-spacing:-.015em}.ds-price{font-weight:750;font-size:2.4rem;line-height:1;letter-spacing:-.04em;color:#2747F5;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}.ds-desc{grid-column:1/-1;color:#525A66;font-size:.98rem}.ds-on-blue{align-self:flex-start;display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:999px;background:#fff;color:#2747F5;font-weight:600;text-decoration:none;transition:background-color .25s cubic-bezier(.16,1,.3,1)}.ds-on-blue:hover{background:#DDE3FF}.ds-on-blue:focus-visible{outline:2px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Carte de prestation",
+      "kind": "card",
+      "refersTo": "service-card",
+      "description": "Carte blanche à filet fin, prix en bleu en haut à droite, fiche en liste de définitions.",
+      "html": "<article class=\"ds-svc\"><div class=\"ds-svc-top\"><h3>Atelier de cadrage</h3><span class=\"ds-svc-price\">199 €</span></div><dl><div><dt>Pour qui</dt><dd>Vous avez une idée mais pas encore de plan.</dd></div><div><dt>Durée</dt><dd>Une demi-journée.</dd></div></dl></article>",
+      "css": ".ds-svc{display:flex;flex-direction:column;gap:14px;padding:32px;background:#fff;border:1px solid #E4E6EA;border-radius:20px;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:#0E1116;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s cubic-bezier(.16,1,.3,1)}.ds-svc:hover{transform:translateY(-3px);box-shadow:0 18px 36px -18px rgba(14,17,22,.28),0 2px 6px -2px rgba(14,17,22,.08)}.ds-svc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.ds-svc h3{margin:0;font-size:1.45rem;font-weight:700;line-height:1.15;letter-spacing:-.025em}.ds-svc-price{font-weight:750;font-size:2.1rem;line-height:1;letter-spacing:-.04em;color:#2747F5;white-space:nowrap;font-variant-numeric:tabular-nums}.ds-svc dl{margin:0;border-top:1px solid #E4E6EA}.ds-svc dl div{display:grid;grid-template-columns:130px 1fr;gap:4px 16px;padding-top:14px}.ds-svc dl div+div{margin-top:14px;border-top:1px solid #E4E6EA}.ds-svc dt{font-weight:600;font-size:.88rem;color:#525A66}.ds-svc dd{margin:0}"
+    },
+    {
+      "name": "Étiquette pilule",
+      "kind": "chip",
+      "refersTo": "chip-link",
+      "description": "Lien d’orientation court, pilule blanche à contour gris ; jamais bleue.",
+      "html": "<a class=\"ds-tag\" href=\"#\">Créer mon site</a>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 18px;border:1px solid #C9CDD4;border-radius:999px;background:#fff;color:#0E1116;font:600 .95rem/1.2 \"Hanken Grotesk\",system-ui,sans-serif;text-decoration:none;white-space:nowrap;transition:border-color .25s cubic-bezier(.16,1,.3,1)}.ds-tag:hover{border-color:#0E1116}.ds-tag:focus-visible{outline:2px solid #2747F5;outline-offset:3px}"
+    },
+    {
+      "name": "Champ sur panneau encre",
+      "kind": "input",
+      "refersTo": "input-on-ink",
+      "description": "Champ du formulaire de contact, posé sur le panneau encre.",
+      "html": "<div class=\"ds-ink\"><label class=\"ds-label\">Votre nom<input class=\"ds-input\" type=\"text\" placeholder=\"Prénom Nom\"></label></div>",
+      "css": ".ds-ink{padding:32px;border-radius:24px;background:#0E1116;color:#fff;font-family:\"Hanken Grotesk\",system-ui,sans-serif}.ds-label{display:grid;gap:8px;font-weight:600;font-size:.98rem;line-height:1.3}.ds-input{width:100%;min-height:54px;padding:13px 16px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(255,255,255,.06);color:#fff;font:400 1.05rem/1.4 \"Hanken Grotesk\",system-ui,sans-serif;caret-color:#8EA0FF;transition:border-color .2s cubic-bezier(.16,1,.3,1),background-color .2s cubic-bezier(.16,1,.3,1)}.ds-input:hover{border-color:rgba(255,255,255,.34)}.ds-input:focus{outline:none;border-color:#8EA0FF;background:rgba(255,255,255,.09);box-shadow:0 0 0 3px rgba(39,71,245,.45)}.ds-input:user-invalid{border-color:#FF8F8F}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Logo texte, quatre liens ardoise, bouton pilule bleu « Me contacter ».",
+      "html": "<header class=\"ds-top\"><a class=\"ds-logo\" href=\"#\">[NOM DE L’ACTIVITÉ]</a><nav class=\"ds-links\"><a href=\"#\">Créer mon site</a><a href=\"#\">Améliorer mon site</a><a href=\"#\">Comment ça se passe</a><a href=\"#\">Questions</a></nav><a class=\"ds-nav-btn\" href=\"#\">Me contacter</a></header>",
+      "css": ".ds-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 32px;min-height:80px;font-family:\"Hanken Grotesk\",system-ui,sans-serif}.ds-logo{margin-right:auto;font-weight:800;font-size:1.2rem;line-height:1;letter-spacing:-.03em;color:#0E1116;text-decoration:none}.ds-links{display:flex;flex-wrap:wrap;gap:6px 28px;font-weight:500;font-size:.97rem;color:#525A66}.ds-links a{padding:6px 0;color:inherit;text-decoration:none;transition:color .2s cubic-bezier(.16,1,.3,1)}.ds-links a:hover{color:#0E1116}.ds-links a:focus-visible,.ds-nav-btn:focus-visible{outline:2px solid #2747F5;outline-offset:3px;border-radius:6px}.ds-nav-btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:999px;background:#2747F5;color:#fff;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .25s cubic-bezier(.16,1,.3,1)}.ds-nav-btn:hover{background:#1A33CC}"
+    },
+    {
+      "name": "Pastille d’étape",
+      "kind": "custom",
+      "refersTo": "step-marker",
+      "description": "Étape numérotée sous un filet encre, cercle bleu de 40 px.",
+      "html": "<div class=\"ds-step\"><span class=\"ds-stop\">1</span><h3>Vous me parlez de votre activité</h3><p>Par visio, par téléphone ou en rendez-vous.</p></div>",
+      "css": ".ds-step{padding-top:28px;border-top:1px solid #0E1116;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:#0E1116}.ds-stop{display:grid;place-items:center;width:40px;height:40px;margin-bottom:28px;border-radius:50%;background:#2747F5;color:#fff;font-weight:700;font-variant-numeric:tabular-nums}.ds-step h3{margin:0 0 10px;font-size:1.5rem;font-weight:700;letter-spacing:-.025em;line-height:1.04}.ds-step p{margin:0;color:#525A66;max-width:38ch}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La vitrine du studio",
+    "overview": "Le site d’un studio web indépendant, au standard du genre et exécuté avec rigueur. Une page blanche franche, de grandes phrases en grotesque serrée, un seul bleu vif qui désigne ce qu’on peut faire, et le travail montré comme une capture produit nette : un site d’exemple complet (ordinateur + téléphone) posé sur un panneau gris. Le site prouve le savoir-faire par sa propre finition, pas par des affirmations.\n\nLa densité est aérée mais pas creuse : des bandes de section généreuses, des panneaux arrondis qui regroupent l’information (les deux choix, les prix, le contact), des filets fins qui structurent les listes. La profondeur reste douce : les surfaces sont plates au repos, seules les cartes de prix et de prestations se soulèvent au survol, et la capture d’exemple porte une ombre longue de « produit posé ».\n\nRejeté explicitement (choix du 2026-12-20) : le déguisement d’ambiance (papier, outils, chaleur pêche / corail / Fraunces de la version précédente) et toute décoration sans rôle.",
+    "keyCharacteristics": [
+      "Fond blanc, encre presque noire, un seul bleu vif réservé aux actions principales et au panneau « Créer ».",
+      "Une seule famille, Hanken Grotesk auto-hébergée, de 400 à 800 ; titres serrés en approche négative.",
+      "Panneaux arrondis 20 px, boutons et étiquettes en pilule, cartes blanches sur panneaux colorés.",
+      "Ombres douces, longues, décalées vers le bas ; jamais d’ombre dure.",
+      "Flèches SVG maison dans les boutons, qui avancent de 3 px au survol.",
+      "Les prix sont des chiffres de premier plan, en graisse 750 et chiffres tabulaires."
+    ],
+    "rules": [
+      { "name": "The One Blue Rule", "body": "Le bleu studio n’existe qu’en un seul usage : ce qu’on peut faire (actions principales, choix coché, focus) et le panneau « Créer ». Aucune étiquette, badge ou décoration ne le porte. Un deuxième élément bleu qui n’est pas une action dilue l’orientation.", "section": "colors" },
+      { "name": "The Borrowed Palette Rule", "body": "Les couleurs chaudes du site d’exemple restent dans la capture. Elles démontrent qu’un site fait ici a sa propre identité ; elles ne remontent jamais dans l’interface.", "section": "colors" },
+      { "name": "The Tight Headline Rule", "body": "Tout titre a une approche négative (de -0.025 em à -0.04 em) et un interlignage entre 0.98 et 1.15, avec `text-wrap: balance`. Un titre à approche nulle sort du système.", "section": "typography" },
+      { "name": "The Numbers Lead Rule", "body": "Un prix est toujours affiché à la taille Price, graisse 750, chiffres tabulaires, sans retour à la ligne. « Sur devis » n’est pas un chiffre : il prend la forme d’une pilule à contour gris, en 600 / 0.95rem.", "section": "typography" },
+      { "name": "The Rest Is Flat Rule", "body": "Au repos, aucune carte ni panneau de l’interface ne porte d’ombre. L’ombre apparaît au survol, ou sur l’objet montré (la capture).", "section": "elevation" },
+      { "name": "The Soft Drop Rule", "body": "Toute ombre est longue, floue, à étalement négatif et décalée vers le bas, teintée de l’encre. Jamais d’ombre dure ni décalée en diagonale.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do réserver le bleu studio (#2747F5) aux actions principales, au choix coché, au focus et au panneau « Créer ».",
+      "Do afficher chaque prix en graisse 750, chiffres tabulaires, dès le premier écran.",
+      "Do utiliser des pilules (999px) pour tout ce qui est cliquable et court, et des coins de 20 px pour les panneaux.",
+      "Do garder les surfaces plates au repos et réserver l’ombre « soulèvement » au survol des cartes, avec une translation de -3 px.",
+      "Do dessiner les icônes et les illustrations en SVG au trait, maison.",
+      "Do couper le glissement du téléphone, les soulèvements et les flèches animées sous `prefers-reduced-motion`.",
+      "Do garder des cibles tactiles d’au moins 44 px."
+    ],
+    "donts": [
+      "Don't poser le bleu sur une étiquette, un badge ou une décoration : un seul bleu, un seul sens.",
+      "Don't réintroduire l’ambiance chaleureuse abandonnée (fond pêche, corail, aubergine, Fraunces) ni un déguisement papier / outils.",
+      "Don't utiliser les couleurs du site d’exemple (crème, brun, sable, bois) en dehors de la capture.",
+      "Don't ajouter une deuxième famille de caractères ni une police d’affichage système.",
+      "Don't mettre d’ombre dure ou décalée en diagonale.",
+      "Don't remplacer les illustrations du site d’exemple par des rayures ou des motifs CSS."
+    ]
+  }
+}

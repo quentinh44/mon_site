@@ -9,7 +9,7 @@ index.html                 accueil : les deux choix, 4 prix, méthode, questions
 autres-prestations.html    ateliers de cadrage, revues, refonte et outils sur mesure
 css/style.css     les styles
 js/main.js        ouverture des textes légaux, présélection du choix dans le formulaire, envoi du formulaire
-fonts/            Fraunces et Instrument Sans (licence SIL OFL)
+fonts/            Hanken Grotesk (licence SIL OFL)
 ```
 
 Aucune étape de compilation : ouvrir `index.html` dans un navigateur suffit.
