@@ -1,7 +1,28 @@
 {
   "detector": {
     "ignoreRules": [],
-    "ignoreFiles": [],
-    "ignoreValues": []
+    "ignoreFiles": [
+      "_archives/**"
+    ],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-20T17:51:54.762Z",
+        "reason": "user chose the Argile direction (cream, terracotta, olive) on 2026-12-20"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "autres-prestations.html"
+        ],
+        "createdAt": "2026-12-20T17:51:54.868Z",
+        "reason": "user chose the Argile direction (cream, terracotta, olive) on 2026-12-20"
+      }
+    ]
   }
 }

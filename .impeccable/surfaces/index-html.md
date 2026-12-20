@@ -17,14 +17,14 @@ Unresolved: nombre de retouches incluses ; nombre de pages du site vitrine.
 
 ## Direction contract
 
-THESIS: le site d'un studio web indépendant, au standard du genre et exécuté avec rigueur : page blanche franche, grandes phrases en grotesque, le travail montré comme une capture produit nette. Refuse le déguisement (papier, outils, ambiance chaleureuse) et la décoration sans rôle.
+THESIS: un atelier chaleureux et fluide. Le site d’exemple (menuiserie) est posé sur une grande forme d’argile qui ondule lentement, comme une pièce sur un établi : le savoir-faire montré dans une ambiance accueillante, ni blanche ni froide. Refuse le blanc clinique, le bleu « tech » et la décoration sans rôle.
 
-OWN-WORLD: fond blanc, encre presque noire #0E1116, un bleu vif unique #2747F5 pour les actions principales et le panneau « Créer », gris clair #F4F5F7 pour les blocs secondaires, filets #E4E6EA ; Hanken Grotesk 400 à 800, titres serrés ; panneaux arrondis 20 px, boutons pilule, ombres douces décalées vers le bas ; flèches SVG maison.
+OWN-WORLD: fond crème #F3E6D4, encre brun foncé #2B1B12, terre cuite #A9411B pour les actions et le panneau « Créer » (plus foncée que la maquette #C2502A pour garder 4,5:1 sur le texte secondaire), olive #5E6B3A pour le panneau « Améliorer », sable #EAD5BA pour les bandes et le grand cercle, argile #E9A77E pour la forme organique ; Bricolage Grotesque 200 à 800, titres lourds et serrés ; panneaux 32 px, cartes 20 px, boutons pilule, ombres douces décalées vers le bas ; flèches SVG maison ; illustrations de menuiserie en SVG dans le site d’exemple.
 
 STORY: le visiteur voit d'abord à quoi ressemble un site fait ici, lit la promesse en une ligne, choisit Créer ou Améliorer avec les prix sous les yeux, comprend la méthode en trois étapes, puis écrit.
 
-FIRST VIEWPORT: en-tête (nom, quatre liens, pilule bleue « Me contacter ») ; à gauche le titre sur trois lignes, le texte, les deux boutons et la mention locale ; à droite la capture navigateur + téléphone du site d'exemple avec sa légende ; en bas de l'écran commence la rangée des quatre prix, regroupés en deux panneaux Créer | Améliorer.
+FIRST VIEWPORT: en-tête (nom, quatre liens, pilule terre cuite « Me contacter ») ; à gauche le titre sur trois lignes, le texte, les deux boutons et la mention locale, avec le cercle sable en bas à gauche ; à droite la capture navigateur + téléphone du site d’exemple sur la forme d’argile, avec sa légende ; en bas de l’écran commence la rangée des quatre prix, regroupés en deux panneaux Créer (terre cuite) | Améliorer (olive).
 
-FORM: canon (sortie standard choisie par l'utilisatrice ou l'utilisateur), seed: 057641243180fa34. Référence de finition : sites de studios indépendants. Interaction signature : le téléphone glisse en place sur la capture à l'arrivée ; survol des cartes de prix qui se soulèvent.
+FORM: direction « A · Argile » choisie par l’utilisatrice ou l’utilisateur le 2026-12-20 parmi trois maquettes chaleureuses (.impeccable/mocks/warm/a-argile.html, approuvée ; b-soleil et c-nuit écartées), après rejet du style blanc « canon » (seed: 057641243180fa34, abandonné). Interaction signature : le téléphone glisse en place à l’arrivée ; la forme d’argile change lentement de contour ; les cartes de prix se soulèvent au survol.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

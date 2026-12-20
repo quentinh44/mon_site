@@ -43,7 +43,7 @@ On part du besoin du client, sans jargon, avec des prix annoncés à l'avance, g
 - Nom de l'activité et logo non décidés : garder `[NOM DE L’ACTIVITÉ]` ; la composition doit accueillir un nom de longueur inconnue.
 - Placeholders à conserver tels quels : `[NOM DE L’ACTIVITÉ]`, `[PRÉNOM NOM]`, `[SIRET]`, `[EMAIL]`, `[NOM ET ADRESSE DE L’HÉBERGEUR]`, `votre-domaine.fr`, identifiant Formspree `VOTRE_ID`.
 - Voix : phrases courtes, mots simples, vouvoiement, aucune promesse non chiffrée.
-- Style choisi le 2026-12-20 : le standard des studios web indépendants, exécuté avec soin et sans détournement. Référence de finition : les sites de petits studios et freelances. Le style « pêche / corail / Fraunces » précédent est abandonné, jugé trop classique.
+- Style choisi le 2026-12-20 : « Argile », un site chaleureux, fluide et « design » (crème, terre cuite, olive, formes organiques, Bricolage Grotesque). Styles écartés : vermillon et noir (trop froid), pêche / corail / Fraunces (trop classique), studio blanc et bleu (trop blanc).
 
 ## Evidence on Hand
 
