@@ -188,13 +188,13 @@ a:hover{text-decoration-color:currentColor}
 .ba-after .ba-chip{right:2.2cqw}
 /* l'avant : un site vieilli, volontairement daté */
 .ba-before{background:#EDE5DA;color:#3B3027;font:400 calc(1.5cqw * var(--k))/1.35 "Times New Roman",Times,serif}
-.o-banner{padding:3.2cqw 2cqw 2.6cqw;background:#8A7560;border-bottom:.5cqw solid #6E5C4A;color:#FBF6EE;font-weight:700;font-size:calc(2.7cqw * var(--k));text-align:center}
+.o-banner{padding:3.2cqw 2cqw 2.6cqw;background:#7A6552;border-bottom:.5cqw solid #5E4D3D;color:#FBF6EE;font-weight:700;font-size:calc(2.7cqw * var(--k));text-align:center}
 .o-nav{padding:1.1cqw;background:#D9CCBB;color:#5A4636;font-size:calc(1.5cqw * var(--k));text-align:center}
 .o-body{display:grid;grid-template-columns:30% 1fr;gap:3cqw;padding:3.4cqw 6cqw}
 .o-photo{display:grid;place-items:center;aspect-ratio:4/3;border:.3cqw solid #A8957F;background:#CDBEAA;color:#6E5C4A;font-size:1.8cqw}
 .o-text p{margin-bottom:1.4cqw}
 .o-small{font-size:calc(1.3cqw * var(--k));color:#6E5C4A}
-.o-foot{position:absolute;left:0;right:0;bottom:0;padding:1.3cqw;background:#DDD1C1;color:#6E5C4A;font-size:calc(1.3cqw * var(--k));text-align:center}
+.o-foot{position:absolute;left:0;right:0;bottom:0;padding:1.3cqw;background:#DDD1C1;color:#5A4636;font-size:calc(1.3cqw * var(--k));text-align:center}
 /* l’après : le site refait, qui donne envie (palette propre à l’exemple) */
 .x-hero{position:relative;overflow:hidden;padding:2.2cqw 5cqw 3cqw;background:#1E3A32;color:#FBF6EE}
 .x-hero::before{content:"";position:absolute;right:-10cqw;top:-18cqw;width:48cqw;aspect-ratio:1;border-radius:50%;background:#C9955B;opacity:.16}
