@@ -12,41 +12,11 @@
   window.addEventListener("hashchange", openDetailsFromHash);
   openDetailsFromHash();
 
-  /* ---------- Onglets de la fiche exemple ---------- */
-  var tabs = document.querySelectorAll(".fiche-tabs [role=tab]");
-
-  var demos = document.querySelector(".demos");
-
-  function selectTab(selected) {
-    // L'animation ne joue qu'au changement d'onglet, pas au chargement
-    if (demos) demos.classList.add("ready");
-
-    tabs.forEach(function (tab) {
-      var isActive = tab === selected;
-      var panel = document.getElementById(tab.getAttribute("aria-controls"));
-
-      tab.setAttribute("aria-selected", isActive);
-      tab.tabIndex = isActive ? 0 : -1;
-      panel.classList.toggle("off", !isActive);
-      panel.classList.toggle("on", isActive);
-    });
-  }
-
-  tabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      selectTab(tab);
-    });
-
-    // Navigation clavier avec les flèches gauche / droite
-    tab.addEventListener("keydown", function (e) {
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-
-      var index = Array.prototype.indexOf.call(tabs, tab);
-      var step = e.key === "ArrowRight" ? 1 : tabs.length - 1;
-      var next = tabs[(index + step) % tabs.length];
-
-      next.focus();
-      next.click();
+  /* ---------- Les boutons des deux panneaux présélectionnent le choix du formulaire ---------- */
+  document.querySelectorAll("[data-demande]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      var radio = document.getElementById("d-" + link.getAttribute("data-demande"));
+      if (radio) radio.checked = true;
     });
   });
 
@@ -54,7 +24,7 @@
   var form = document.querySelector("form");
   var message = document.getElementById("msg");
 
-  if (!form || !window.fetch) return;
+  if (!form || !message || !window.fetch) return;
 
   function showMessage(text, isError) {
     message.className = isError ? "msg err" : "msg";
