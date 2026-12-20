@@ -207,7 +207,7 @@ a:hover{text-decoration-color:currentColor}
 .n-photo{aspect-ratio:4/3;overflow:hidden;border-radius:2cqw;background:#EFE4D3}
 .n-form{display:grid;grid-template-columns:minmax(0,1fr);gap:1.2cqw;padding:2.6cqw 3cqw;box-shadow:0 1.4cqw 3cqw -1.6cqw rgba(30,20,14,.35);border-radius:2cqw;background:#F1E8DA}
 .n-fh{grid-column:1 / -1;font:700 calc(2cqw * var(--k))/1.1 var(--font);letter-spacing:-.02em}
-.n-field{padding:1.1cqw 1.6cqw;border:1px solid #D9CBB6;border-radius:1cqw;background:#FBF8F3;color:#8A7B6C}
+.n-field{padding:1.1cqw 1.6cqw;border:1px solid #D9CBB6;border-radius:1cqw;background:#FBF8F3;color:#6B5D4F}
 .n-wide{grid-column:1 / -1;padding-bottom:4cqw}
 .n-send{justify-self:start;padding:1.2cqw 3cqw;border-radius:999px;background:#2A2119;color:#FBF8F3;font-weight:600}
 /* la poignée */
