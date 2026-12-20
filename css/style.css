@@ -176,8 +176,9 @@ a:hover{text-decoration-color:currentColor}
 .offer[tabindex="-1"]:focus{outline:none}
 
 /* ---------- Avant / après ---------- */
-.ba-band{padding-top:clamp(56px,7vw,96px);padding-bottom:0}
-.ba{margin:0}
+#choix{padding-bottom:clamp(28px,2.6vw,40px)}
+.ba-band{padding-top:clamp(24px,2.4vw,36px);padding-bottom:0}
+.ba{max-width:920px;margin:0 auto}
 .ba-frame{--k:1;position:relative;container-type:inline-size;aspect-ratio:16/9;overflow:hidden;border-radius:clamp(20px,2.4vw,32px);background:#E9E9E9;box-shadow:0 40px 70px -34px rgba(30,20,14,.5),0 2px 8px -2px rgba(30,20,14,.1)}
 .ba-frame:has(.ba-range:focus-visible){outline:2px solid var(--terra);outline-offset:4px}
 .ba-layer{position:absolute;inset:0;overflow:hidden}
@@ -195,7 +196,7 @@ a:hover{text-decoration-color:currentColor}
 .o-small{font-size:calc(1.3cqw * var(--k));color:#555}
 .o-foot{position:absolute;left:0;right:0;bottom:0;padding:1.3cqw;background:#D6D6D6;color:#555;font-size:calc(1.3cqw * var(--k));text-align:center}
 /* l'après */
-.n-nav{display:flex;align-items:center;gap:3cqw;padding-bottom:2.2cqw;margin-bottom:5cqw;border-bottom:1px solid #E8DFD2}
+.n-nav{display:flex;align-items:center;gap:3cqw;padding-bottom:2.2cqw;margin-bottom:6cqw;border-bottom:1px solid #E8DFD2}
 .n-nav b{font:700 calc(2.1cqw * var(--k))/1 var(--font);letter-spacing:-.02em}
 .n-links{display:flex;gap:2.4cqw;margin-left:auto;color:#6B5D4F}
 .n-tel{margin-right:8cqw;padding:.7cqw 1.8cqw;border-radius:999px;background:#EBDDC8;font-weight:700;white-space:nowrap}
@@ -204,6 +205,11 @@ a:hover{text-decoration-color:currentColor}
 .n-p{margin-bottom:3cqw;color:#6B5D4F}
 .n-btn{display:inline-block;padding:1.5cqw 3.2cqw;border-radius:999px;background:#2A2119;color:#FBF8F3;font-weight:600}
 .n-photo{aspect-ratio:4/3;overflow:hidden;border-radius:2cqw;background:#EFE4D3}
+.n-form{display:grid;grid-template-columns:minmax(0,1fr);gap:1.2cqw;padding:2.6cqw 3cqw;box-shadow:0 1.4cqw 3cqw -1.6cqw rgba(30,20,14,.35);border-radius:2cqw;background:#F1E8DA}
+.n-fh{grid-column:1 / -1;font:700 calc(2cqw * var(--k))/1.1 var(--font);letter-spacing:-.02em}
+.n-field{padding:1.1cqw 1.6cqw;border:1px solid #D9CBB6;border-radius:1cqw;background:#FBF8F3;color:#8A7B6C}
+.n-wide{grid-column:1 / -1;padding-bottom:4cqw}
+.n-send{justify-self:start;padding:1.2cqw 3cqw;border-radius:999px;background:#2A2119;color:#FBF8F3;font-weight:600}
 /* la poignée */
 .ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:0;pointer-events:none}
 .ba-handle::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:var(--paper);box-shadow:0 0 0 1px rgba(30,20,14,.12)}
@@ -392,3 +398,7 @@ footer a{color:var(--ink)}
   .logo{font-size:.95rem}
   .nav-btn{padding:8px 12px;font-size:.92rem}
 }
+
+/* ---------- Questions → contact : écart resserré ---------- */
+#questions{padding-bottom:clamp(32px,3vw,48px)}
+#contact{padding-top:clamp(16px,1.6vw,24px)}
